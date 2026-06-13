@@ -2,18 +2,18 @@
 
 @font-face {
   font-family: "Long";
-  src: url("/fonts/long.woff");
+  src: url("../public/fonts/long.woff");
 }
 
 @font-face {
   font-family: "Round";
-  src: url("/fonts/round.woff");
+  src: url("../public/fonts/round.woff");
 }
 
 @font-face {
   font-family: "Round Bold";
   font-weight: bold;
-  src: url("/fonts/round-bold.woff");
+  src: url("../public/fonts/round-bold.woff");
 }
 
 @theme {
@@ -237,7 +237,7 @@ main {
 }
 
 .mask-wrapper {
-  mask-image: url("/images/big-hero-text.svg");
+  mask-image: url("../public/images/big-hero-text.svg");
   mask-repeat: no-repeat;
 }
 
